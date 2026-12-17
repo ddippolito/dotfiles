@@ -1,10 +1,7 @@
+set nocompatible
+filetype off
 let mapleader = ","
 
-if executable('/bin/zsh')
-  set shell=/bin/zsh
-endif
-
-filetype off
 
 set rtp+=~/.vim/bundle/Vundle.vim
 set rtp+=/usr/local/opt/fzf
@@ -42,7 +39,6 @@ hi TabLineFill cterm=NONE ctermbg=NONE ctermfg=1 gui=NONE
 hi TabLineSel ctermfg=2
 hi VertSplit cterm=NONE ctermfg=2 gui=NONE
 
-set nocompatible
 set number
 set expandtab
 set hlsearch
